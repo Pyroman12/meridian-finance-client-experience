@@ -1,6 +1,6 @@
 import crypto from 'node:crypto';
 
-const SITE_URL = 'https://meridian-finance-client-experience.vercel.app';
+const SITE_URL = 'https://meridian-finance-client-experience-nine.vercel.app';
 const REDIRECT_URI = `${SITE_URL}/api/auth/google/callback`;
 const SCOPES = ['openid', 'email', 'https://www.googleapis.com/auth/gmail.send'];
 
